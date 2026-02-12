@@ -34,11 +34,9 @@ A React Native mobile application for browsing doctor availability and booking 3
 npm test
 ```
 
-## Demo Video
+## Demo
 
-[![Watch the demo video](https://img.shields.io/badge/Watch%20Demo-YouTube-red?style=for-the-badge)](https://github.com/nirsamon/rn-doctor-scheduler/releases/tag/v1.0.0#:~:text=Screen.Recording.2026%2D02%2D12.at.4.30.28.PM.mov)
-
-Check out this video to see the app in action: [YouTube Link](YOUR_VIDEO_LINK_HERE)
+![App Demo](doctorsched-rn.gif)
 
 ## Usage
 
