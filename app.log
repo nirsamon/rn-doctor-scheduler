@@ -1,0 +1,11 @@
+
+> doctorscheduler@1.0.0 start
+> expo start
+
+Starting project at /Users/a10020384/.gemini/antigravity/scratch/DoctorScheduler
+› Port 8081 is running this app in another window
+  /Users/a10020384/.gemini/antigravity/scratch/DoctorScheduler (pid 72205)
+Input is required, but 'npx expo' is in non-interactive mode.
+Required input:
+> Use port 8082 instead?
+› Skipping dev server
